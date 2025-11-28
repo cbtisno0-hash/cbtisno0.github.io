@@ -1,0 +1,54 @@
+<!DOCTYPE html> <!-- Indica que este documento usa HTML5. Esto le dice al navegador cómo interpretar el contenido. -->
+
+<html lang="es"> <!-- Abre el documento HTML y define el idioma como español. Esto ayuda a lectores de pantalla y SEO. -->
+
+<head> <!-- Sección de metadatos y enlaces a recursos externos -->
+    <meta charset="UTF-8"> <!-- Define la codificación de caracteres como UTF-8, permitiendo acentos, eñes y símbolos especiales -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Permite que la página sea responsiva en móviles y tablets -->
+    <title>BICIS DE MONTAÑA</title> <!-- Título de la página que aparece en la pestaña del navegador -->
+    <link rel="stylesheet" href="css/instyle.css"> <!-- Enlace al archivo CSS donde se define el estilo del carrusel y de la página -->
+</head>
+
+<body> <!-- Inicio del cuerpo de la página, donde se muestra el contenido al usuario -->
+
+<div class="carousel"> <!-- Contenedor principal del carrusel -->
+    <!-- Función en la página: delimita el área del carrusel donde se mostrarán las imágenes y los controles de navegación -->
+
+    <!-- Radio buttons: controlan cuál slide se muestra -->
+    <input type="radio" name="slide" id="slide1" checked> <!-- Radio 1: selecciona la primera diapositiva por defecto -->
+    <input type="radio" name="slide" id="slide2"> <!-- Radio 2: selecciona la segunda diapositiva -->
+    <input type="radio" name="slide" id="slide3"> <!-- Radio 3: selecciona la tercera diapositiva -->
+    <!-- Función: permiten que el usuario cambie de diapositiva haciendo clic en los botones de navegación, sin usar JavaScript -->
+
+    <!-- Slides: contenedor de las imágenes del carrusel -->
+    <div class="slides">
+        <!-- Cada slide es un contenedor individual para una imagen -->
+        <div class="slide s1">
+            <img src="montaña1.jpg" alt="bicicleta de montaña 1">
+            <!-- Función: muestra la primera bicicleta de montaña en el carrusel -->
+        </div>
+
+        <div class="slide">
+            <img src="montaña2.jpg" alt="bicicleta de montaña 2">
+            <!-- Función: muestra la segunda bicicleta de montaña cuando se selecciona el radio correspondiente -->
+        </div>
+
+        <div class="slide">
+            <img src="montaña3.jpg" alt="bicicleta de montaña 3">
+            <!-- Función: muestra la tercera bicicleta de montaña cuando se selecciona el radio correspondiente -->
+        </div>
+    </div>
+
+    <!-- Navigation: botones de puntos debajo del carrusel -->
+    <div class="navigation">
+        <label for="slide1"></label> <!-- Botón que activa la primera diapositiva -->
+        <label for="slide2"></label> <!-- Botón que activa la segunda diapositiva -->
+        <label for="slide3"></label> <!-- Botón que activa la tercera diapositiva -->
+        <!-- Función en la página: permite al usuario navegar entre las diapositivas de manera visual e intuitiva -->
+    </div>
+
+</div>
+
+</body>
+</html> <!-- Fin del documento HTML -->
+ 
